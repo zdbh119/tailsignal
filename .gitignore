@@ -1,0 +1,4 @@
+.env
+paper_book.json
+last_scan.json
+__pycache__/
